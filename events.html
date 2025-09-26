@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ar">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>كل الفعاليات | دليل فعاليات المدينة</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="./CSS/style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold text-success d-flex align-items-center" href="index.html">
+          <img src="./img/logo.png" alt="Logo" width="60" height="60" class="me-2" />
+          دليل فعاليات المدينة
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item"><a class="nav-link" href="index.html">الصفحة الرئيسية</a></li>
+            <li class="nav-item"><a class="nav-link active" href="events.html">الفعاليات</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">عن الدليل</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">اتصل بنا</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="py-5 bg-success bg-gradient text-white text-center mt-5">
+      <div class="container">
+        <h1 class="fw-bold mb-3">كل الفعاليات القادمة</h1>
+        <p class="lead mb-0">استكشف فعاليات مدينتك حسب التاريخ أو التصنيف أو المكان</p>
+      </div>
+    </header>
+
+    <!-- Filter Toolbar -->
+  <form id="filterForm" class="row g-3 align-items-center mb-4">
+  <!-- فلترة حسب التصنيفات -->
+  <div class="col-sm-3">
+    <select id="categoryFilter" class="form-select">
+      <option value="">كل التصنيفات</option>
+      <option value="ثقافي">ثقافي</option>
+      <option value="رياضي">رياضي</option>
+      <option value="عائلي">عائلي</option>
+      <option value="موسيقي">موسيقي</option>
+    </select>
+  </div>
+  <!-- فلترة حسب التاريخ -->
+  <div class="col-sm-3">
+    <select id="dateFilter" class="form-select">
+      <option value="">كل التواريخ</option>
+      <option value="2025-09-28">28 سبتمبر 2025</option>
+      <option value="2025-09-30">30 سبتمبر 2025</option>
+      <option value="2025-10-01">1 أكتوبر 2025</option>
+      <option value="2025-10-02">2 أكتوبر 2025</option>
+    </select>
+  </div>
+  <!-- فلترة حسب الموقع -->
+  <div class="col-sm-3">
+    <select id="locationFilter" class="form-select">
+      <option value="">كل الأماكن</option>
+      <option value="أوبرا دمشق">أوبرا دمشق</option>
+      <option value="ملعب المدينة">ملعب المدينة</option>
+      <option value="حديقة تشرين">حديقة تشرين</option>
+      <option value="مكتبة دمشق">مكتبة دمشق</option>
+    </select>
+  </div>
+  <div class="col-sm-2">
+    <button type="submit" class="btn btn-success w-100">فلترة</button>
+  </div>
+</form>
+  
+    <!-- Events Cards -->
+    <main class="container mb-5">
+      <div id="eventsGrid" class="row g-4">
+        <!-- Example Event Card -->
+        <div class="col-12 col-md-6 col-lg-4 event-card" data-category="موسيقي" data-date="2025-09-30" data-location="أوبرا دمشق">
+          <div class="card h-100 shadow-sm">
+            <img src="./img/main2.jpeg" class="card-img-top" alt="حفل موسيقي"/>
+            <div class="card-body">
+              <h5 class="card-title">ليالي أوبرا دمشق</h5>
+              <span class="badge bg-primary mb-2">موسيقي</span>
+              <p class="card-text mb-1">عروض مباشرة لأفضل الفرق الموسيقية.</p>
+              <p class="mb-1"><i class="bi bi-calendar-event"></i> 30 سبتمبر 2025</p>
+              <p class="mb-1"><i class="bi bi-geo-alt"></i> أوبرا دمشق</p>
+              <a href="event.html?id=1" class="btn btn-success mt-2">التفاصيل</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4 event-card" data-category="ثقافي" data-date="2025-10-02" data-location="مكتبة دمشق">
+          <div class="card h-100 shadow-sm">
+            <img src="img\معرض الكتاب.webp" class="card-img-top" alt="معرض الكتاب"/>
+            <div class="card-body">
+              <h5 class="card-title">معرض الكتاب</h5>
+              <span class="badge bg-warning mb-2">ثقافي</span>
+              <p class="card-text mb-1">اكتشف أحدث الكتب والقصص.</p>
+              <p class="mb-1"><i class="bi bi-calendar-event"></i> 2 أكتوبر 2025</p>
+              <p class="mb-1"><i class="bi bi-geo-alt"></i> مكتبة دمشق</p>
+              <a href="event.html?id=2" class="btn btn-success mt-2">التفاصيل</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4 event-card" data-category="رياضي" data-date="2025-09-28" data-location="ملعب المدينة">
+          <div class="card h-100 shadow-sm">
+            <img src="img\ملعب تشرين.webp" class="card-img-top" alt="بطولة رياضية"/>
+            <div class="card-body">
+              <h5 class="card-title">بطولة المدينة الرياضية</h5>
+              <span class="badge bg-danger mb-2">رياضي</span>
+              <p class="card-text mb-1">منافسات رياضية وحماسية لجميع الأعمار.</p>
+              <p class="mb-1"><i class="bi bi-calendar-event"></i> 28 سبتمبر 2025</p>
+              <p class="mb-1"><i class="bi bi-geo-alt"></i> ملعب المدينة</p>
+              <a href="event.html?id=3" class="btn btn-success mt-2">التفاصيل</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4 event-card" data-category="عائلي" data-date="2025-10-05" data-location="حديقة تشرين">
+          <div class="card h-100 shadow-sm">
+            <img src="img\حديقة تشرين.webp" class="card-img-top" alt="مهرجان عائلي"/>
+            <div class="card-body">
+              <h5 class="card-title">مهرجان العائلة</h5>
+              <span class="badge bg-success mb-2">عائلي</span>
+              <p class="card-text mb-1">فعاليات ممتعة للأطفال والعائلات.</p>
+              <p class="mb-1"><i class="bi bi-calendar-event"></i> 5 أكتوبر 2025</p>
+              <p class="mb-1"><i class="bi bi-geo-alt"></i> حديقة تشرين</p>
+              <a href="event.html?id=4" class="btn btn-success mt-2">التفاصيل</a>
+            </div>
+          </div>
+        </div>
+        <!-- Add more event cards as needed -->
+      </div>
+      <!-- No events message -->
+      <div id="noEventsMsg" class="text-center text-muted mt-4 d-none">
+        لا توجد فعاليات مطابقة للبحث أو الفلترة.
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer py-5 bg-light mt-auto">
+      <div class="container">
+        <div class="row flex-row-reverse">
+          <div class="row">
+            <div class="col-md-3 text-center text-md-start mb-4 mb-md-0">
+              <img src="./img/logo.png" alt="Logo" width="60" class="mb-2" />
+              <h5 class="fw-bold">دليل فعاليات المدينة</h5>
+            </div>
+            <div class="col-md-3 mb-4 mb-md-0">
+              <h6 class="fw-bold mb-3">روابط سريعة</h6>
+              <ul class="list-unstyled">
+                <li><a href="index.html">الصفحة الرئيسية</a></li>
+                <li><a href="events.html">الفعاليات</a></li>
+                <li><a href="about.html">عن الدليل</a></li>
+                <li><a href="contact.html">اتصل بنا</a></li>
+              </ul>
+            </div>
+            <div class="col-md-3 mb-4 mb-md-0">
+              <h6 class="fw-bold mb-3">معلومات التواصل</h6>
+              <ul class="list-unstyled">
+                <li>📞 +963 333 333 333</li>
+                <li>✉️ info@cityevents.com</li>
+                <li>📍 دمشق، سوريا</li>
+              </ul>
+            </div>
+             <div class="col-md-3">
+              <h6 class="fw-bold mb-3">ارسل لنا استفسار</h6>
+              <div class="footer-form">
+                <form id="messageForm" novalidate>
+                  <div class="input-group">
+                    <input
+                      id="userMessage"
+                      type="text"
+                      class="form-control"
+                      placeholder="اكتب رسالتك..."
+                    />
+                    <button class="btn btn-primary" type="submit">📨</button>
+                      <i class="bi bi-send"></i>
+                    </button>
+                  </div>
+                  <small id="formMessage" class="d-block mt-2"></small>
+                </form>
+              </div>
+            </div>
+          </div>
+            <div class="col-md-3">
+              <h6 class="fw-bold mb-3">تابعنا</h6>
+              <a href="#" class="me-2"><img src="img\فيس.webp" alt="Facebook" width="32"/></a>
+              <a href="#" class="me-2"><img src="img\انستا.webp" alt="Instagram" width="32"/></a>
+              <a href="#" class="me-2"><img src="img\تنزيل (1).webp" alt="Twitter" width="32"/></a>
+            </div>
+          </div>
+          <div class="text-center mt-4">
+            <small>© دليل فعاليات المدينة. جميع الحقوق محفوظة.</small>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS + Optionally your JS for filtering -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+  const filterForm = document.getElementById('filterForm');
+  const eventsGrid = document.getElementById('eventsGrid');
+  const noEventsMsg = document.getElementById('noEventsMsg');
+
+  filterForm.addEventListener('submit', function(e) {
+    e.preventDefault();
+    const category = document.getElementById('categoryFilter').value;
+    const date = document.getElementById('dateFilter').value;
+    const location = document.getElementById('locationFilter').value;
+
+    let found = false;
+    document.querySelectorAll('.event-card').forEach(card => {
+      const cardCategory = card.getAttribute('data-category');
+      const cardDate = card.getAttribute('data-date');
+      const cardLocation = card.getAttribute('data-location');
+      let show = true;
+
+      if (category && cardCategory !== category) show = false;
+      if (date && cardDate !== date) show = false;
+      if (location && cardLocation !== location) show = false;
+
+      card.style.display = show ? 'block' : 'none';
+      if (show) found = true;
+    });
+    noEventsMsg.classList.toggle('d-none', found);
+  });
+</script>
+  </body>
+</html>
